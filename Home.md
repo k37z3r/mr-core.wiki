@@ -12,6 +12,7 @@ NodeJS<br>
 `nmp install util`<br>
 `nmp install discord.js`<br>
 `nmp install fs`<br>
+`nmp install dotenv`<br>
 
 ## What need to do at mr-discord?<br>
 **1.**<br>
@@ -29,4 +30,7 @@ accept the bot<br>
 <br>
 **2.**
 copy this resoure in your resource-folder
-open `./config/config.js` and setup every option
+open `./config/config.js` and setup every option<br>
+<br>
+## What todo with .env?<br>
+setup every settings, save and move it to the root of your altv
