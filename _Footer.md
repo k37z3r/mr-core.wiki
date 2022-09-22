@@ -1,1 +1,1 @@
-for more support, come into my discord
+## for more support, come into my [Discord](https://discord.gg/vepJQd3PnB)
