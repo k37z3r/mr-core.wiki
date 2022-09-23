@@ -1,11 +1,16 @@
 # Welcome to the myroleplay (mr-core) wiki!
 
 ## What do i need?<br>
-altV<br>
+altV-Server<br>
 NodeJS<br>
+mysql-server (e.g. MariaDB)<br>
 
-## What do i need for altV?
-<br>I'm not part of the altV development team, so please check: https://altv.mp/#/
+## Where can i get a mysql server and what do i need?<br>
+The easiest way to get a mysql-server is, you install xampp.<br>
+I'm not part of the xampp development team, so please check: https://www.apachefriends.org/
+
+## Where can i get a altV-Server and what do i need?
+<br>I'm not part of the altV development team, so please check: https://altv.mp/
 
 ## I already have altV and NodeJS, what else do I need?<br>
 `nmp install axios`<br>
@@ -28,9 +33,13 @@ copy the URL is generated at bottom<br>
 open a new windows or tab and paste&open the url<br>
 accept the bot<br>
 <br>
-**2.**
+**2.**<br>
 copy this resoure in your resource-folder
 open `./config/config.js` and setup every option<br>
+**3.**<br>
+execute the sql-file<br>
+**4.**<br>
+open your server.cfg and put in: `'mr-discord'`
 <br>
 ## What todo with .env?<br>
 setup every settings, save and move it to the root of your altv
