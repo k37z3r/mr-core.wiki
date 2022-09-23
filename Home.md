@@ -14,12 +14,10 @@ I'm not part of the xampp development team, so please check: https://www.apachef
 
 ## I already have altV and NodeJS, what else do I need?<br>
 `nmp install axios`<br>
-`nmp install util`<br>
 `nmp install discord.js`<br>
-`nmp install fs`<br>
 `nmp install dotenv`<br>
 
-## What need to do at mr-discord?<br>
+## What need to do at myroleplay?<br>
 **1.**<br>
 you need to setup a bot at: https://discord.com/developers/applications<br>
 look at https://gfycat.com/ancientpositivebobcat to know what is todo<br>
@@ -34,12 +32,12 @@ open a new windows or tab and paste&open the url<br>
 accept the bot<br>
 <br>
 **2.**<br>
-copy this resoure in your resource-folder
-open `./config/config.js` and setup every option<br>
+copy this resoures to your resource-folder
+open `./mr-functions/config/config.js` and setup every option<br>
 **3.**<br>
 execute the sql-file<br>
 **4.**<br>
-open your server.cfg and put in: `'mr-discord'`
+open your server.cfg and put in: `'mr-discord', 'mr-functions'`
 <br>
 ## What todo with .env?<br>
 setup every settings, save and move it to the root of your altv
