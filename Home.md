@@ -16,6 +16,8 @@ I'm not part of the xampp development team, so please check: https://www.apachef
 `nmp install axios`<br>
 `nmp install discord.js`<br>
 `nmp install dotenv`<br>
+`nmp install fs`<br>
+`nmp install mysql`<br>
 
 ## What need to do at myroleplay?<br>
 **1.**<br>
