@@ -39,7 +39,8 @@ open `./mr-functions/config/config.js` and setup every option<br>
 **3.**<br>
 execute the sql-file<br>
 **4.**<br>
-open your server.cfg and put in: `'mr-discord', 'mr-functions'`
+open your server.cfg<br>
+find resources and put into the brackets: `'mr-functions', 'mr-discord', 'mr-phone', 'mr-casino', 'mr-pillbox', 'mr-iplloader', 'mr-dancinginnightclub'`
 <br>
 ## What todo with .env?<br>
 setup every settings, save and move it to the root of your altv
