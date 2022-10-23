@@ -34,7 +34,10 @@ open a new windows or tab and paste&open the url<br>
 accept the bot<br>
 <br>
 **2.**<br>
-copy this resoures to your resource-folder
+copy this resoures to your resource-folder<br>
+`git clone https://github.com/k37z3r/myroleplay.git`<br>
+or<br>
+`wget https://github.com/k37z3r/myroleplay/archive/refs/heads/main.zip`<br><br>
 open `./mr-functions/config/config.js` and setup every option<br>
 **3.**<br>
 execute the sql-file<br>
