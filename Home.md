@@ -46,4 +46,6 @@ open your server.cfg<br>
 find resources and put into the brackets: `'mr-functions', 'mr-discord', 'mr-phone', 'mr-casino', 'mr-pillbox', 'mr-iplloader', 'mr-dancinginnightclub'`
 <br>
 ## What todo with .env?<br>
-setup every settings, save and move it to the root of your altv
+setup every settings, save and move it to the root of your altv<br>
+## Sometimes i get kicked: "you have to need discord"?<br>
+this is due to discord, because sometimes it happens that alt:V is forbidden to connect to discord. Just restart your alt:V-Client, then it works again
