@@ -1,4 +1,4 @@
-# Welcome to the myroleplay (mr-core) wiki!
+# Welcome to the mr-core wiki!
 
 ## What do i need?<br>
 altV-Server<br>
@@ -19,7 +19,7 @@ I'm not part of the xampp development team, so please check: https://www.apachef
 `nmp install fs`<br>
 `nmp install mysql`<br>
 
-## What need to do at myroleplay?<br>
+## What need to do at mr-core?<br>
 **1.**<br>
 you need to setup a bot at: https://discord.com/developers/applications<br>
 look at https://gfycat.com/ancientpositivebobcat to know what is todo<br>
