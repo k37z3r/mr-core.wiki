@@ -42,8 +42,11 @@ open `./mr-functions/config/config.js` and setup every option<br>
 **3.**<br>
 execute the sql-file<br>
 **4.**<br>
+login at https://gta-spot.com/ and get secretSID and secretPID<br>
+**5.**<br>
 open your server.cfg<br>
-find resources and put into the brackets: `'mr-functions', 'mr-discord', 'mr-phone', 'mr-casino', 'mr-pillbox', 'mr-iplloader', 'mr-dancinginnightclub'`
+find resources and put into the brackets: `'mr-functions', 'mr-discord', 'mr-phone', 'mr-casino', 'mr-pillbox', 'mr-iplloader', 'mr-dancinginnightclub', 'mr-toplist-updater'`<br>
+put at the end of server.cfg: `secretSID: 'irgfsehiurgs'` (here comes your SID in, to get your SID login at https://gta-spot.com)
 <br>
 ## What todo with .env?<br>
 setup every settings, save and move it to the root of your altv<br>
