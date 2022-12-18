@@ -44,7 +44,7 @@ execute the sql-file<br>
 **4.**<br>
 login at https://gta-spot.com/ and get secretSID and secretPID<br>
 **5.**<br>
-open your server.cfg<br>
+open your server.cfg (if you have toml, then open server.toml)<br>
 find resources and put into the brackets: `'mr-functions', 'mr-discord', 'mr-phone', 'mr-casino', 'mr-pillbox', 'mr-iplloader', 'mr-dancinginnightclub', 'mr-toplist-updater'`<br>
 put at the end of server.cfg: `secretSID: 'irgfsehiurgs'` (here comes your SID in, to get your SID login at https://gta-spot.com)
 <br>
