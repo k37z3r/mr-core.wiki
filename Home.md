@@ -52,3 +52,7 @@ put at the end of server.cfg: `secretSID: 'irgfsehiurgs'` (here comes your SID i
 setup every settings, save and move it to the root of your altv<br>
 ## Sometimes i get kicked: "you have to need discord"?<br>
 this is due to discord, because sometimes it happens that alt:V is forbidden to connect to discord. Just restart your alt:V-Client, then it works again
+<br>
+## i,ve an error: Using .cfg files is discouraged, consider using the '--convert-config-format' commandline argument<br>
+start your server with argument --convert-config-format<br>
+example: `./altv-server --convert-config-format`
