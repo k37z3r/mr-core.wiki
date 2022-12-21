@@ -1,7 +1,7 @@
 # Welcome to the mr-core wiki!
 
 ## What do i need?<br>
-altV-Server<br>
+altV-Server version >= 13.37<br>
 NodeJS<br>
 mysql-server (e.g. MariaDB)<br>
 
