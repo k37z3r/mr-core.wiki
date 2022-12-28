@@ -10,11 +10,21 @@ The easiest way to get a mysql-server is, you install xampp.<br>
 I'm not part of the xampp development team, so please check: https://www.apachefriends.org/
 
 ## Where can i get a altV-Server and what do i need?
-<br>I'm not part of the altV development team, so please check: https://altv.mp/
+I'm not part of the altV development team, so please check: https://altv.mp/
 
-## I already have altV and NodeJS, what else do I need?<br>
+## I already have altV, NodeJS and mysql-server, what else do I need?<br>
+**if you have plesk at debian-distribution:**<br>
+`/opt/plesk/node/18/bin/nmp install axios`<br>
+`/opt/plesk/node/18/bin/nmp install discord.js`<br>
+`/opt/plesk/node/18/bin/nmp install discord-rpc`<br>
+`/opt/plesk/node/18/bin/nmp install dotenv`<br>
+`/opt/plesk/node/18/bin/nmp install fs`<br>
+`/opt/plesk/node/18/bin/nmp install mysql`<br>
+<br>
+**if you haven't plesk at debian-distribution:**<br>
 `nmp install axios`<br>
 `nmp install discord.js`<br>
+`nmp install discord-rpc`<br>
 `nmp install dotenv`<br>
 `nmp install fs`<br>
 `nmp install mysql`<br>
